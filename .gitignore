@@ -1,0 +1,21 @@
+target
+.snfoundry_cache/
+snfoundry_trace/
+coverage/
+profile/
+# Scarb (Cairo build artifacts)
+target/
+
+# Entorno y variables secretas (¡CRÍTICO!)
+.env
+.env.local
+*.keystore
+*.account
+
+# Node.js (Si tienes un monorepo con Scaffold-Stark o scripts)
+node_modules/
+.pnp
+.pnp.js
+
+# OS generated files
+.DS_Store
